@@ -148,9 +148,3 @@ LIMIT 20;
 
 - **Аутентификация WB API** — токен передаётся в заголовке `Authorization: Bearer <token>`. Если для вашего токена нужен другой заголовок (например, `X-Authorization`), это меняется в `src/wbClient.js`.
 - **Коэффициент сортировки** — по умолчанию используется `box_delivery_marketplace_coef_expr`. При необходимости сортировку можно изменить в методе `getLatestTariffsSortedByCoefficient` в `src/services/tariffService.js`.
-
-### Что должно быть в репозитории
-
-- код приложения (`src`, `migrations`, `knexfile.js`, `package.json`, `Dockerfile`, `docker-compose.yml`);
-- `.env.example` без секретов;
-- актуальный `README.md` (этот файл).
