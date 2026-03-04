@@ -154,5 +154,3 @@ LIMIT 20;
 - код приложения (`src`, `migrations`, `knexfile.js`, `package.json`, `Dockerfile`, `docker-compose.yml`);
 - `.env.example` без секретов;
 - актуальный `README.md` (этот файл).
-
-Ссылку на репозиторий можно указывать в откликах на вакансию / в ТЗ, этого достаточно для проверки решения.
